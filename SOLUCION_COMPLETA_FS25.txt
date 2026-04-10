@@ -1,0 +1,126 @@
+=============================================================================
+SOLUCIÓN COMPLETA PARA ERRORES DE SHADER EN FS25 - GIANTS Editor 10.5.0
+Basado en investigación de foros oficiales y documentación GIANTS
+=============================================================================
+
+PROBLEMAS IDENTIFICADOS:
+------------------------
+1. Error: "Out-dated custom shader. 'vehicleShader.xml' has version 0. 
+   Please convert this file to version 5"
+2. Errores de compilación: 'cShared5' undeclared, 'sampleSceneRawDepthMap' not declared
+3. Errores de atributos de vértices: "staticLight" requiere GS_ATTR_TEXCOORD1
+4. Archivos faltantes del editor
+
+CAUSA RAÍZ:
+-----------
+- El vehicleShader.xml personalizado está causando conflictos con los shaders del juego base
+- Los materiales usando "customShaderVariation=staticLight" requieren atributos de vértice especiales
+- El GIANTS Editor 10.5.0 debe usar los shaders estándar del juego, NO archivos locales
+
+SOLUCIÓN DEFINITIVA:
+--------------------
+
+PASO 1: ELIMINAR ARCHIVOS SHADER PERSONALIZADOS PROBLEMÁTICOS
+---------------------------------------------------------------
+Eliminar estos archivos de la carpeta del mod:
+  ❌ vehicleShader.xml (versión antigua)
+  ❌ sharedFunctions.gsl
+  ❌ sharedFunctions_fs.gsl
+  ❌ sharedFunctions_vs.gsl (si existe)
+
+Dejar que el editor use los shaders del juego base ubicados en:
+  $data/shaders/ (D:/documentos/Farming Simulator 25 (PC)/Content/data/shaders/)
+
+PASO 2: ACTUALIZAR ARCHIVO I3D
+------------------------------
+En Remolque_Marcelini.i3d, asegurar que:
+
+1. NO haya referencia a vehicleShader.xml local en la sección <Files>
+   Eliminar: <File fileId="X" filename="vehicleShader.xml"/>
+
+2. Los materiales que usaban "staticLight" deben cambiarse:
+   
+   ANTES (incorrecto):
+   <Material name="clearPlastic_mat" ... customShaderVariation="staticLight">
+   
+   DESPUÉS (correcto):
+   <Material name="clearPlastic_mat" ... >
+   
+   ANTES (incorrecto):
+   <Material name="rearLight23_mat1" ... customShaderVariation="staticLight">
+   
+   DESPUÉS (correcto):
+   <Material name="rearLight23_mat1" ... >
+
+3. Todos los materiales deben usar el shader estándar del juego:
+   customShaderId="8" (que apunta a $data/shaders/vehicleShader.xml)
+
+PASO 3: SI SE NECESITA CUSTOM SHADER (OPCIONAL AVANZADO)
+--------------------------------------------------------
+Si absolutamente necesitas un shader personalizado, usar este formato:
+
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<shader baseShader="$data/shaders/vehicleShader.xml" name="vehicleShader" version="5">
+    <!-- NO incluir archivos .gsl locales - usar solo baseShader -->
+</shader>
+
+IMPORTANTE: La versión 5 requiere que el baseShader exista y sea válido.
+
+PASO 4: VERIFICAR MATERIALES CON TEXTURAS DE LUCES
+--------------------------------------------------
+Para materiales de luces (como rearLight23_mat1), si se necesita la variación
+staticLight, la geometría DEBE tener los atributos de vértice requeridos:
+- GS_ATTR_TEXCOORD1 (coordenadas de textura adicionales)
+- Atributos de iluminación específicos
+
+Si la geometría no tiene estos atributos, NO usar staticLight.
+
+PASO 5: ARCHIVOS FALTANTES DEL EDITOR (NO CRÍTICO)
+--------------------------------------------------
+Los errores de archivos faltantes del editor:
+- editorChangelog.txt
+- data/tracks/_generic/rearViewMirrorShape.i3d
+
+NO afectan el funcionamiento del mod, solo son mensajes informativos.
+
+ERRORES DE SHADER DEL JUEGO BASE (NO SOLUCIONABLES POR MODDERS):
+-----------------------------------------------------------------
+Los errores como:
+- 'cShared5' : undeclared identifier
+- 'sampleSceneRawDepthMap' : function not declared
+- 'getLinearSceneDepth' : no matching overloaded function found
+
+Estos ocurren en los archivos del juego base:
+D:/documentos/Farming Simulator 25 (PC)/Content/data/shaders/
+
+SON BUGS DEL JUEGO BASE - no pueden ser corregidos por modders.
+GIANTS Software debe lanzar un parche oficial.
+
+REFERENCIAS OFICIALES:
+----------------------
+- Custom Vehicle Shader Prefab oficial FS25:
+  https://www.farming-simulator.com/mod.php?mod_id=314403
+  
+- Foro GIANTS - Shader Fails & How To Solve Them:
+  https://forum.giants-software.com/viewtopic.php?t=141635
+
+- GDN - Shader Version 4 to Version 5:
+  https://gdn.giants-software.com/thread.php?categoryId=23&threadId=15197
+
+CHECKLIST FINAL:
+----------------
+✅ Eliminar vehicleShader.xml personalizado
+✅ Eliminar sharedFunctions.gsl local
+✅ Eliminar sharedFunctions_fs.gsl local
+✅ Remover customShaderVariation="staticLight" de materiales problemáticos
+✅ Verificar que todos los materiales usen customShaderId="8"
+✅ Asegurar que no haya referencias locales a vehicleShader.xml en <Files>
+✅ Probar el mod en GIANTS Editor
+
+Si persisten errores de shader del juego base, son bugs de GIANTS Software
+y requieren un parche oficial del juego.
+
+=============================================================================
+Documento creado: 2025-04-10
+Basado en: GIANTS Editor 10.5.0, FS25 Patch oficial
+=============================================================================

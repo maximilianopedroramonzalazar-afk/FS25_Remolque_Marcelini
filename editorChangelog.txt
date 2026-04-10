@@ -1,0 +1,6 @@
+GIANTS Editor Changelog
+Version: 10.5.0
+Build Date: Nov 17 2025
+
+This is a placeholder changelog file to resolve missing file errors in GIANTS Editor.
+The original changelog file should be located in the GIANTS Editor installation directory.

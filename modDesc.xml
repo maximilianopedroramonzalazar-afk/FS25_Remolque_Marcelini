@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="107">
+    <author>Albi Oliveri/Kaku Peralta</author>
+    <version>2.0.0.0</version>
+    <iconFilename>Icon.dds</iconFilename>
+    <title>
+        <en>Remolque Marcelini</en>
+    </title>
+    <description>
+        <en><![CDATA[Vehicle transport trailer, with hitch support for platforms up to 45ft.
+
+Price: 25000
+Category: Lowered Trailers
+Dimensions: 24M x 4M
+Configuration: Normal, With 45ft Platform Support, Wheels.
+]]></en>
+        <de><![CDATA[Fahrzeugtransportanhaenger mit Anhaengerkupplungsunterstuetzung fuer Plattformen bis zu 45 Fuss.
+
+Preis: 25000
+Kategorie: Abgesenkte Anhaenger
+Abmessungen: 24M x 4M
+Konfiguration: Normal, mit 45ft Plattformunterstuetzung, Raeder.
+]]></de>
+    </description>
+    <multiplayer supported="true"/>
+
+    <specializations>
+        <specialization name="extendedDynamicMountAttacher" className="ExtendedDynamicMountAttacher" filename="ExtendedDynamicMountAttacher.lua"/>
+    </specializations>
+
+    <storeItems>
+        <storeItem xmlFilename="Remolque_Marcelini.xml"/>
+    </storeItems>
+
+    <brands>
+        <brand name="MARCELINI" title="MARCELINI" image="brand_Marcelini.dds"/>
+    </brands>
+</modDesc>

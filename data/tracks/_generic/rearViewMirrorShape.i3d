@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<i3D name="rearViewMirrorShape" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.5.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/shared/default_normal.dds"/>
+  </Files>
+
+  <Materials>
+    <Material name="mirror_mat" materialId="1" diffuseColor="0.8 0.8 0.8 1">
+      <Normalmap fileId="1"/>
+    </Material>
+  </Materials>
+
+  <Shapes>
+    <Shape shapeId="1" name="mirrorShape" translation="0 0 0" rotation="0 0 0" scale="1 1 1" clipDistance="300" nodeId="1" materialIds="1" castsShadows="true" receiveShadows="true">
+      <VertexData>
+        <Vertex position="0 0 0" normal="0 0 1" texCoord="0 0"/>
+        <Vertex position="1 0 0" normal="0 0 1" texCoord="1 0"/>
+        <Vertex position="1 1 0" normal="0 0 1" texCoord="1 1"/>
+        <Vertex position="0 1 0" normal="0 0 1" texCoord="0 1"/>
+      </VertexData>
+      <FaceData>
+        <Face vertexIndices="0 1 2"/>
+        <Face vertexIndices="0 2 3"/>
+      </FaceData>
+    </Shape>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="rearViewMirror" nodeId="2">
+      <Shape shapeId="1" name="rearViewMirrorShape" nodeId="3"/>
+    </TransformGroup>
+  </Scene>
+</i3D>

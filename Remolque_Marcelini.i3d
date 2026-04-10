@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="Remolque_Marcelini.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.5.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="23" filename="$data/shared/assets/assetLibraryDecals_diffuse.png"/>
+    <File fileId="24" filename="$data/shared/assets/assetLibraryDecals_normal.png"/>
+    <File fileId="21" filename="$data/shared/assets/lights/lizard/rearLight21Glass_vmask.png"/>
+    <File fileId="20" filename="$data/shared/assets/lights/lizard/rearLight21_normal.png"/>
+    <File fileId="22" filename="$data/shared/assets/lights/lizard/rearLight21_vmask.png"/>
+    <File fileId="25" filename="$data/shared/assets/lights/lizard/rearLight22_normal.png"/>
+    <File fileId="26" filename="$data/shared/assets/lights/lizard/rearLight22_vmask.png"/>
+    <File fileId="29" filename="$data/shared/assets/lights/lizard/rearLight23_normal.png"/>
+    <File fileId="30" filename="$data/shared/assets/lights/lizard/rearLight23_vmask.png"/>
+    <File fileId="19" filename="$data/shared/clearPlastic_diffuse.png"/>
+    <File fileId="13" filename="$data/shared/default_normal.dds"/>
+    <File fileId="28" filename="Textura/Calco.dds"/>
+    <File fileId="17" filename="Textura/Calcos.dds"/>
+    <File fileId="18" filename="Textura/CalcosAODiffuseMap.png"/>
+    <File fileId="11" filename="Textura/Carreton.dds"/>
+    <File fileId="14" filename="Textura/textures/Adesivos.dds"/>
+    <File fileId="15" filename="Textura/textures/cegonha_normal.dds"/>
+    <File fileId="16" filename="Textura/textures/cegonha_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="01 - Default" materialId="9" diffuseColor="0 0 0 1" customShaderId="2">
+    </Material>
+    <Material name="02 - Default" materialId="10">
+      <Texture fileId="28"/>
+    </Material>
+    <Material name="adesivos_mat" materialId="11">
+      <Texture fileId="14"/>
+      <Normalmap fileId="15"/>
+      <Glossmap fileId="16"/>
+    </Material>
+    <Material name="assetLibraryDecals_mat" materialId="12" customShaderId="2">
+      <Texture fileId="23"/>
+      <Normalmap fileId="24"/>
+      <Glossmap fileId="22"/>
+    </Material>
+    <Material name="clearPlastic_mat" materialId="13" alphaBlending="true" customShaderId="2">
+      <Texture fileId="19"/>
+      <Normalmap fileId="20"/>
+      <Glossmap fileId="21"/>
+    </Material>
+    <Material name="clearPlastic_mat" materialId="14" alphaBlending="true" customShaderId="2">
+      <Texture fileId="19"/>
+      <Normalmap fileId="25"/>
+      <Glossmap fileId="26"/>
+    </Material>
+    <Material name="clearPlastic_mat" materialId="15" alphaBlending="true" customShaderId="2">
+      <Texture fileId="19"/>
+      <Normalmap fileId="29"/>
+      <Glossmap fileId="30"/>
+    </Material>
+    <Material name="lambert1" materialId="16" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="lambert1" materialId="17" diffuseColor="0.494118 0.494118 0.494118 1">
+      <Normalmap fileId="13"/>
+    </Material>
+    <Material name="Material #25" materialId="18" customShaderId="2">
+      <Texture fileId="17"/>
+      <Glossmap fileId="18"/>
+    </Material>
+    <Material name="Material #265" materialId="19" diffuseColor="1 1 1 1" customShaderId="2">
+      <Glossmap fileId="11"/>
+    </Material>
+    <Material name="rearLight21_mat1" materialId="20" diffuseColor="0.494118 0.494118 0.494118 1" alphaBlending="true" customShaderId="2">
+      <Normalmap fileId="13"/>
+      <Glossmap fileId="22"/>
+    </Material>
+    <Material name="rearLight22_mat1" materialId="21" diffuseColor="0.494118 0.494118 0.494118 1" alphaBlending="true" customShaderId="2">
+      <Normalmap fileId="25"/>
+      <Glossmap fileId="26"/>
+    </Material>
+    <Material name="rearLight23_mat1" materialId="22" diffuseColor="0.494118 0.494118 0.494118 1" alphaBlending="true" customShaderId="2">
+      <Normalmap fileId="29"/>
+      <Glossmap fileId="30"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="23" diffuseColor="0.486275 0.486275 0.486275 1" customShaderId="2">
+    </Material>
+    <Material name="UnnamedMaterial" materialId="25" diffuseColor="1 1 1 1">
+    </Material>
+    <Material name="UnnamedMaterial" materialId="24" diffuseColor="1 1 1 1" customShaderId="2">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="Remolque_Marcelini.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="Remolque_Marcelini" translation="0 0.557097 0.571112" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x802102" collisionFilterMask="0x802102" clipDistance="300" objectMask="0xff00ff" nodeId="130" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23">
+      <TransformGroup name="Marcelini" scale="0.8 0.8 0.84" objectMask="0xff00ff" nodeId="131">
+        <Shape name="Patas" rotation="90 -0 0" shapeId="2" objectMask="0xff00ff" nodeId="132" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+        <TransformGroup name="Colision_Pata" translation="0 -0.696371 -0.679895" objectMask="0xff00ff" nodeId="133">
+          <Shape name="ColisionPata" translation="0 0.66 6.5" shapeId="3" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="134" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+        </TransformGroup>
+        <TransformGroup name="Ruedas" objectMask="0xff00ff" nodeId="135">
+          <TransformGroup name="Rodas" translation="1.051 -0.0455495 -10.9259" scale="1.15 1.15 1.15" objectMask="0xff00ff" nodeId="136"/>
+          <TransformGroup name="Rodas" translation="1.111 -0.0455495 -9.42428" scale="1.15 1.15 1.15" objectMask="0xff00ff" nodeId="137"/>
+          <TransformGroup name="Rodas" translation="1.111 -0.15 -6.32199" objectMask="0xff00ff" nodeId="138">
+            <TransformGroup name="Rodas" objectMask="0xff00ff" nodeId="139"/>
+          </TransformGroup>
+          <TransformGroup name="Rodas" visibility="false" objectMask="0xff00ff" nodeId="140"/>
+          <TransformGroup name="Rodas" translation="-1.051 -0.0455495 -10.9259" scale="1.15 1.15 1.15" objectMask="0xff00ff" nodeId="141"/>
+          <TransformGroup name="Rodas" translation="-1.111 -0.0455495 -9.42428" scale="1.15 1.15 1.15" objectMask="0xff00ff" nodeId="142"/>
+          <TransformGroup name="Rodas" translation="-1.111 -0.15 -6.32199" objectMask="0xff00ff" nodeId="143">
+            <TransformGroup name="Rodas" objectMask="0xff00ff" nodeId="144"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="Rampa_delantera" translation="1.749 -0.0619637 4.91973" scale="1.25 1.30534 1.141" objectMask="0xff00ff" nodeId="145">
+          <TransformGroup name="Rampa" translation="0 1.10719 0.562089" objectMask="0xff00ff" nodeId="146">
+            <Shape name="Plataforma enganche" translation="-1.399 -1.19592 -4.33657" rotation="90 -0 0" scale="1 0.928382 1.081" shapeId="4" objectMask="0xff00ff" nodeId="147" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="Alarge1" translation="0 0 1.19209e-07" rotation="-2.42328e-13 -0 0" scale="0.8 0.84 0.8" shapeId="5" objectMask="0xff00ff" nodeId="148" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="Alirgue2" translation="0 0 1.19209e-07" rotation="-2.42328e-13 -0 0" scale="0.8 0.84 0.8" shapeId="6" objectMask="0xff00ff" nodeId="149" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <TransformGroup name="transform" translation="1.407 6.81044 -1.06685" rotation="-86.559 0 0" objectMask="0xff00ff" nodeId="150">
+                <TransformGroup name="transform" rotation="3.41509e-06 -1.70755e-06 180" objectMask="0xff00ff" nodeId="151">
+                  <Shape name="Visagras2" rotation="0 -0 -180" shapeId="7" objectMask="0xff00ff" nodeId="152" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+                    <Shape name="Extension1" translation="-1.407 -1.4737 -6.73413" rotation="86.5588 2.54444e-13 -3.64247e-06" scale="0.8 0.840027 0.8" shapeId="8" objectMask="0xff00ff" nodeId="153" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+                  </Shape>
+                  <Shape name="cube" translation="0.291041 -0.0288124 0.018301" scale="1 0.963652 1.054" shapeId="9" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="154" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="transform" translation="-1.433 6.96109 -1.05779" rotation="-86.559 0 0" objectMask="0xff00ff" nodeId="155">
+                <TransformGroup name="transform" rotation="6.4033e-07 6.4033e-07 -180" objectMask="0xff00ff" nodeId="156">
+                  <Shape name="Visagras3" rotation="0 -2.13443e-07 -180" shapeId="10" objectMask="0xff00ff" nodeId="157" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+                    <Shape name="Extension2" translation="1.433 -1.4737 -6.88505" rotation="86.5588 -0 6.04305e-13" scale="0.8 0.840027 0.8" shapeId="11" objectMask="0xff00ff" nodeId="158" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+                  </Shape>
+                  <Shape name="cube" translation="-0.285743 -0.028811 -0.132621" shapeId="12" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="159" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+                </TransformGroup>
+              </TransformGroup>
+            </Shape>
+            <Shape name="Colision" translation="-1.3992 -0.231204 1.61643" rotation="2.38881 -0 0" shapeId="13" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="160" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="17"/>
+            <TransformGroup name="Colision" translation="-0.00653068 -0.151633 3.57206" rotation="-60 -0 0" objectMask="0xff00ff" nodeId="161">
+              <Shape name="supportCol" translation="-1.39267 -0.0655093 0.148215" shapeId="14" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="162" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="17"/>
+            </TransformGroup>
+            <TransformGroup name="Calcos_Izquierda" translation="-1.3992 -1.5932 -5.46974" scale="1 0.957605 1.04336" objectMask="0xff00ff" nodeId="163">
+              <Shape name="pPlane1" translation="1.35852 1.34867 7.08884" rotation="1.5 -0 0" scale="1 1 1.28159" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="164" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+              <Shape name="pPlane1" translation="1.35852 1.37453 6.1011" rotation="1.5 -0 0" scale="1 1 1.28159" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="165" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            </TransformGroup>
+            <TransformGroup name="Calcos_Derecha" translation="-1.3992 -1.5932 -5.47" scale="1 0.957605 1.04336" objectMask="0xff00ff" nodeId="166">
+              <Shape name="pPlane1" translation="-1.38741 1.35495 7.1077" rotation="178.7 -5.00897e-06 -180" scale="1 1 1.3131" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="167" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+              <Shape name="pPlane1" translation="-1.38741 1.37871 6.06051" rotation="178.7 -5.00897e-06 -180" scale="1 1 1.3131" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="168" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            </TransformGroup>
+            <Shape name="Calco" translation="-1.4 -1.58626 -5.98036" scale="1.1 1.05337 1.1477" shapeId="16" objectMask="0xff00ff" nodeId="169" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="18"/>
+          </TransformGroup>
+          <Shape name="Rampa" translation="-1.399 0.0474693 -4.31342" rotation="90 -0 0" scale="0.8 0.876759 0.766" shapeId="17" objectMask="0xff00ff" nodeId="170" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="HidraulicoPecho" translation="-1.3992 0.0474694 -4.31343" rotation="90 -0 0" scale="0.8 0.876762 0.766084" shapeId="18" objectMask="0xff00ff" nodeId="171" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="TrabaPecho" translation="-1.3992 0.0474694 -4.31177" rotation="90 -0 0" scale="0.8 0.876424 0.766084" shapeId="19" objectMask="0xff00ff" nodeId="172" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <TransformGroup name="transform" translation="-0.0182012 0.920716 0.402418" rotation="15 -0 0" objectMask="0xff00ff" nodeId="173">
+            <Shape name="Colision" translation="-1.381 0.137864 -0.326145" rotation="23 -0 0" shapeId="20" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="174" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+          </TransformGroup>
+        </TransformGroup>
+        <Shape name="Chasis" rotation="90 -0 0" shapeId="21" objectMask="0xff00ff" nodeId="175" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+          <TransformGroup name="Laterales" translation="0 -0.679896 0.696372" rotation="-90 -0 0" scale="1.25 1.25 1.19048" objectMask="0xff00ff" nodeId="176">
+            <Shape name="Plataforma" translation="1.406 0.747 -0.713998" shapeId="22" clipDistance="300" objectMask="0xff00ff" nodeId="177" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="colpart3" shapeId="23" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="178" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </Shape>
+            <Shape name="Plataforma" translation="-1.445 0.746966 -0.713504" shapeId="24" clipDistance="300" objectMask="0xff00ff" nodeId="179" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="colpart3" shapeId="25" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="180" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </Shape>
+            <Shape name="Visagras3" translation="-1.445 1.00231 -5.30716" shapeId="26" objectMask="0xff00ff" nodeId="181" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="001" translation="1.44469 -0.445212 5.87827" rotation="90 -0 0" scale="0.8 0.839997 0.8" shapeId="27" objectMask="0xff00ff" nodeId="182" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="colpart3" shapeId="28" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="183" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </Shape>
+            <Shape name="Visagras4" translation="1.406 1.00231 -6.74218" shapeId="29" objectMask="0xff00ff" nodeId="184" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="002" translation="-1.406 -0.445212 7.31328" rotation="90 -0 0" scale="0.8 0.839997 0.8" shapeId="30" objectMask="0xff00ff" nodeId="185" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="colpart3" shapeId="31" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="186" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </Shape>
+            <Shape name="Visagras5" translation="1.402 1.12467 -8.70687" shapeId="29" objectMask="0xff00ff" nodeId="187" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="002" translation="-1.406 -0.445212 7.31328" rotation="90 -0 0" scale="0.8 0.839997 0.8" shapeId="30" objectMask="0xff00ff" nodeId="188" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="colpart3" shapeId="31" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="189" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </Shape>
+            <Shape name="Visagras6" translation="-1.43264 1.125 -7.26598" shapeId="26" objectMask="0xff00ff" nodeId="190" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="001" translation="1.44469 -0.445212 5.87827" rotation="90 -0 0" scale="0.8 0.839997 0.8" shapeId="27" objectMask="0xff00ff" nodeId="191" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="colpart3" shapeId="28" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="192" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </Shape>
+            <TransformGroup name="transform" translation="1.406 0.690094 -9.50547" objectMask="0xff00ff" nodeId="193">
+              <Shape name="005" translation="-1.40698 -0.675886 8.99224" rotation="90 -0 0" scale="1.11 1.11 1.11" shapeId="32" clipDistance="300" objectMask="0xff00ff" nodeId="194" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="colpart3" translation="0 0.0102028 -0.400441" shapeId="33" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="195" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </TransformGroup>
+            <TransformGroup name="transform" translation="-1.444 0.690094 -9.50547" objectMask="0xff00ff" nodeId="196">
+              <Shape name="001" translation="1.443 -0.675886 8.99224" rotation="90 -0 0" scale="1.11 1.11 1.11" shapeId="34" clipDistance="300" objectMask="0xff00ff" nodeId="197" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+              <Shape name="colpart3" translation="0.014 -0.0591539 8.76824" shapeId="35" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="198" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="Soportes" translation="1.758 -1.52931 -0.237" rotation="-90 -0 0" scale="1.25 1.25 1.19048" objectMask="0xff00ff" nodeId="199">
+            <Shape name="Alargue1" rotation="90 -0 0" scale="0.8 0.84 0.8" shapeId="36" objectMask="0xff00ff" nodeId="200" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+            <Shape name="Alargue2" rotation="90 -0 0" scale="0.8 0.84 0.8" shapeId="37" objectMask="0xff00ff" nodeId="201" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          </TransformGroup>
+        </Shape>
+        <TransformGroup name="PuertaTrasera" translation="1.754 0.11434 -12.981" objectMask="0xff00ff" nodeId="202">
+          <Shape name="VisagrasIz" translation="0.011 0.349254 0.0334787" rotation="0 0 1.85479e-12" shapeId="38" objectMask="0xff00ff" nodeId="203" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+            <Shape name="LateralIz" translation="-1.41384 10.8706 0.440691" shapeId="39" objectMask="0xff00ff" nodeId="204" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+            <Shape name="cube" translation="-0.397497 0.670653 0.0482512" rotation="4.07111e-13 -2.18085e-27 -1.85479e-12" shapeId="40" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="205" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+          </Shape>
+          <Shape name="VisagrasD" translation="-3.559 0.349254 0.0334787" shapeId="41" objectMask="0xff00ff" nodeId="206" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+            <Shape name="LateralD" translation="2.15627 10.8706 0.440691" scale="1.25 1.25 1.19048" shapeId="42" objectMask="0xff00ff" nodeId="207" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+            <Shape name="cube" translation="0.360726 0.670654 0.0482512" shapeId="40" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="208" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+          </Shape>
+          <Shape name="SoporteD" translation="0 -3.24249e-05 0" rotation="90.0583 -0 0" scale="1 0.952381 1" shapeId="43" objectMask="0xff00ff" nodeId="209" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="SoporteI" translation="0 -3.24249e-05 0" rotation="90.5209 -0 0" scale="1 0.952384 1" shapeId="44" objectMask="0xff00ff" nodeId="210" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <TransformGroup name="Paragolpe1" translation="-1.754 -0.0777667 -0.307" scale="1.25 1.25 1.19048" objectMask="0xff00ff" nodeId="211">
+            <Shape name="Paragolpe" translation="0.2808 -0.0109571 9.417" rotation="90 -0 0" scale="0.8 0.84 0.8" shapeId="45" objectMask="0xff00ff" nodeId="212" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <TransformGroup name="lights" translation="-0.378 -11.239 -0.214809" rotation="-90 -0 0" scale="0.741 0.741247 1" objectMask="0xff00ff" nodeId="213">
+                <TransformGroup name="Turns" translation="0 -0.007 3.617" rotation="-90 0 0" scale="1 1.003 1" objectMask="0xff00ff" nodeId="214">
+                  <Light name="turnLightLeft" translation="2.152 3.58064 -0.227" rotation="70 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="215" type="spot" color="0.31 0.14 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="4" coneAngle="140" dropOff="3"/>
+                  <Light name="turnLightRight" translation="-2.152 3.581 -0.227" rotation="70 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="216" type="spot" color="0.31 0.14 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="4" coneAngle="140" dropOff="3"/>
+                  <Shape name="turnLightStatic" translation="2.16308 3.63254 -0.236277" rotation="-2.09264e-06 -0 0" shapeId="46" clipDistance="75" objectMask="0xff00ff" nodeId="217" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="turnLightStatic" translation="-2.163 3.63254 -0.236277" rotation="-2.09264e-06 -0 0" shapeId="46" clipDistance="75" objectMask="0xff00ff" nodeId="218" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="rearLight21Orange" translation="2.16308 3.57084 -0.236276" rotation="-2.09264e-06 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="219" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="220" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" shapeId="49" clipDistance="75" objectMask="0xff00ff" nodeId="221" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight21Orange" translation="-2.163 3.57084 -0.236276" rotation="-2.09264e-06 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="222" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="223" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" shapeId="49" clipDistance="75" objectMask="0xff00ff" nodeId="224" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                </TransformGroup>
+                <TransformGroup name="Brakes" scale="1 1.003 1" objectMask="0xff00ff" nodeId="225">
+                  <Light name="backLightsLeft" translation="1.75202 -0.213139 0.00850994" rotation="-20 -0 0" clipDistance="75" objectMask="0xff00ff" nodeId="226" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Light name="backLightsRight" translation="-1.752 -0.213 0.009" rotation="-20 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="227" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Shape name="lightStatic" translation="1.75 -0.241148 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="228" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="lightStatic" translation="-1.75 -0.241002 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="229" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="rearLight21Red" translation="1.75 -0.241149 0.034" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="230" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="231" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="232" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight21Red" translation="-1.75 -0.241 0.034" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="233" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="234" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="235" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                </TransformGroup>
+                <TransformGroup name="Rearlights" scale="1 1.003 1" objectMask="0xff00ff" nodeId="236">
+                  <Shape name="reverseLightRightStatic" translation="-1.887 -0.242955 -0.0310235" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="52" clipDistance="75" objectMask="0xff00ff" nodeId="237" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="14"/>
+                  <Shape name="reverseLightRightStatic" translation="1.887 -0.242955 -0.0310235" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="52" clipDistance="75" objectMask="0xff00ff" nodeId="238" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="14"/>
+                  <Shape name="lightStatic" translation="-2.02107 -0.241002 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="239" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="lightStatic" translation="2.02243 -0.241148 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="240" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Light name="backLightsLeft" translation="2.02 -0.213139 0.00850994" rotation="-20 -0 0" clipDistance="75" objectMask="0xff00ff" nodeId="241" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Light name="backLightsRight" translation="-2.02 -0.213 0.009" rotation="-20 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="242" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Light name="workLightFrontHigh" translation="1.89383 -0.233325 0.00516927" rotation="-20 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="243" type="spot" color="0.85 0.85 1" intensity="110000" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="100" dropOff="2">
+                    <Light name="workLightFrontHigh1" translation="-3.79022 0.00783123 0.011251" clipDistance="75" objectMask="0xff00ff" nodeId="244" type="spot" color="0.85 0.85 1" intensity="110000" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="100" dropOff="2"/>
+                  </Light>
+                  <Shape name="rearLight21Red" translation="2.02243 -0.241148 0.0339999" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="245" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="246" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="247" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight21Red" translation="-2.02107 -0.241002 0.0339999" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="248" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="249" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="250" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight22White" translation="-1.887 -0.243 0.0141574" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="53" clipDistance="300" objectMask="0xff00ff" nodeId="251" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="21">
+                    <Shape name="innerPartStatic" translation="0 0.0132983 3.52252e-05" shapeId="54" clipDistance="75" objectMask="0xff00ff" nodeId="252" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="21"/>
+                  </Shape>
+                  <Shape name="rearLight22White" translation="1.887 -0.243 0.0141574" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="53" clipDistance="300" objectMask="0xff00ff" nodeId="253" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="21">
+                    <Shape name="innerPartStatic" translation="0 0.0132983 3.52252e-05" shapeId="54" clipDistance="75" objectMask="0xff00ff" nodeId="254" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="21"/>
+                  </Shape>
+                </TransformGroup>
+                <Shape name="lanterna" translation="0.0361441 -0.32 13.325" rotation="90 -0 0" scale="50 50 50" shapeId="55" objectMask="0xff00ff" nodeId="255" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="9"/>
+              </TransformGroup>
+            </Shape>
+            <Shape name="003" shapeId="56" objectMask="0xff00ff" nodeId="256" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="18"/>
+          </TransformGroup>
+          <TransformGroup name="Paragolpe2" translation="-1.754 2.24504 -0.084" rotation="90 -0 0" scale="1.25 1.25 1.19048" objectMask="0xff00ff" nodeId="257">
+            <Shape name="Paragolpe" translation="0.2808 -0.0109571 9.417" rotation="90 -0 0" scale="0.8 0.84 0.8" shapeId="45" objectMask="0xff00ff" nodeId="258" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <TransformGroup name="lights" translation="-0.378 -11.239 -0.214809" rotation="-90 -0 0" scale="0.741 0.74125 1" objectMask="0xff00ff" nodeId="259">
+                <TransformGroup name="Turns" translation="0 -0.007 3.617" rotation="-90 0 0" scale="1 1.003 1" objectMask="0xff00ff" nodeId="260">
+                  <Light name="turnLightLeft" translation="2.152 3.58064 -0.227" rotation="70 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="261" type="spot" color="0.31 0.14 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="4" coneAngle="140" dropOff="3"/>
+                  <Light name="turnLightRight" translation="-2.152 3.581 -0.227" rotation="70 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="262" type="spot" color="0.31 0.14 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="4" coneAngle="140" dropOff="3"/>
+                  <Shape name="turnLightStatic" translation="2.16308 3.63254 -0.236277" rotation="-2.09264e-06 -0 0" shapeId="46" clipDistance="75" objectMask="0xff00ff" nodeId="263" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="turnLightStatic" translation="-2.163 3.63254 -0.236277" rotation="-2.09264e-06 -0 0" shapeId="46" clipDistance="75" objectMask="0xff00ff" nodeId="264" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="rearLight21Orange" translation="2.16308 3.57084 -0.236276" rotation="-2.09264e-06 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="265" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="266" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" shapeId="49" clipDistance="75" objectMask="0xff00ff" nodeId="267" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight21Orange" translation="-2.163 3.57084 -0.236276" rotation="-2.09264e-06 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="268" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="269" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" shapeId="49" clipDistance="75" objectMask="0xff00ff" nodeId="270" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                </TransformGroup>
+                <TransformGroup name="Brakes" scale="1 1.003 1" objectMask="0xff00ff" nodeId="271">
+                  <Light name="backLightsLeft" translation="1.75202 -0.213139 0.00850994" rotation="-20 -0 0" clipDistance="75" objectMask="0xff00ff" nodeId="272" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Light name="backLightsRight" translation="-1.752 -0.213 0.009" rotation="-20 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="273" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Shape name="lightStatic" translation="1.75 -0.241148 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="274" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="lightStatic" translation="-1.75 -0.241002 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="275" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="rearLight21Red" translation="1.75 -0.241149 0.034" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="276" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="277" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="278" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight21Red" translation="-1.75 -0.241 0.034" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="279" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="280" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="281" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                </TransformGroup>
+                <TransformGroup name="Rearlights" scale="1 1.003 1" objectMask="0xff00ff" nodeId="282">
+                  <Shape name="reverseLightRightStatic" translation="-1.887 -0.242955 -0.0310235" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="52" clipDistance="75" objectMask="0xff00ff" nodeId="283" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="14"/>
+                  <Shape name="reverseLightRightStatic" translation="1.887 -0.242955 -0.0310235" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="52" clipDistance="75" objectMask="0xff00ff" nodeId="284" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="14"/>
+                  <Shape name="lightStatic" translation="-2.02107 -0.241002 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="285" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Shape name="lightStatic" translation="2.02243 -0.241148 -0.027699" rotation="-90 -0 0" shapeId="50" clipDistance="75" objectMask="0xff00ff" nodeId="286" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="13"/>
+                  <Light name="backLightsLeft" translation="2.02 -0.213139 0.00850994" rotation="-20 -0 0" clipDistance="75" objectMask="0xff00ff" nodeId="287" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Light name="backLightsRight" translation="-2.02 -0.213 0.009" rotation="-20 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="288" type="spot" color="0.5 0 0" intensity="110000" emitDiffuse="true" emitSpecular="true" range="5" coneAngle="110" dropOff="3"/>
+                  <Light name="workLightFrontHigh" translation="1.89383 -0.233325 0.00516927" rotation="-20 0 0" clipDistance="75" objectMask="0xff00ff" nodeId="289" type="spot" color="0.85 0.85 1" intensity="110000" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="100" dropOff="2">
+                    <Light name="workLightFrontHigh1" translation="-3.79022 0.00783123 0.011251" clipDistance="75" objectMask="0xff00ff" nodeId="290" type="spot" color="0.85 0.85 1" intensity="110000" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="100" dropOff="2"/>
+                  </Light>
+                  <Shape name="rearLight21Red" translation="2.02243 -0.241148 0.0339999" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="291" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="292" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="293" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight21Red" translation="-2.02107 -0.241002 0.0339999" rotation="-90 -0 0" shapeId="47" clipDistance="75" objectMask="0xff00ff" nodeId="294" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="20">
+                    <Shape name="decal" translation="1.06567e-09 0.067323 -0.000115143" shapeId="48" clipDistance="30" objectMask="0xff00ff" nodeId="295" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="12"/>
+                    <Shape name="innerPartStatic" translation="0 0 6.13057e-07" shapeId="51" clipDistance="75" objectMask="0xff00ff" nodeId="296" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="20"/>
+                  </Shape>
+                  <Shape name="rearLight22White" translation="-1.887 -0.243 0.0141574" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="53" clipDistance="300" objectMask="0xff00ff" nodeId="297" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="21">
+                    <Shape name="innerPartStatic" translation="0 0.0132983 3.52252e-05" shapeId="54" clipDistance="75" objectMask="0xff00ff" nodeId="298" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="21"/>
+                  </Shape>
+                  <Shape name="rearLight22White" translation="1.887 -0.243 0.0141574" rotation="-90 -0 0" scale="1.321 1.80658 1.321" shapeId="53" clipDistance="300" objectMask="0xff00ff" nodeId="299" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="21">
+                    <Shape name="innerPartStatic" translation="0 0.0132983 3.52252e-05" shapeId="54" clipDistance="75" objectMask="0xff00ff" nodeId="300" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="21"/>
+                  </Shape>
+                </TransformGroup>
+                <Shape name="lanterna" translation="0.0361441 -0.32 13.325" rotation="90 -0 0" scale="50 50 50" shapeId="55" objectMask="0xff00ff" nodeId="301" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="9"/>
+              </TransformGroup>
+            </Shape>
+            <Shape name="003" shapeId="57" objectMask="0xff00ff" nodeId="302" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="18"/>
+          </TransformGroup>
+          <TransformGroup name="RefHidraulico" translation="-1.99926 0.195967 0.072443" rotation="101.985 5.00896e-06 -180" scale="1 1.00002 1.0007" objectMask="0xff00ff" nodeId="303"/>
+          <Shape name="Colision" translation="-1.773 1.07329 -0.0387138" rotation="90 -0 0" shapeId="58" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="304" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+          <Shape name="PuertaTrasera" translation="-1.403 -0.0914631 10.904" rotation="90 -0 0" shapeId="59" objectMask="0xff00ff" nodeId="305" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+            <Shape name="cartel_precaucion" translation="-0.350531 0.672312 0.675966" rotation="-90 -0 0" scale="1.375 1.375 1.30952" shapeId="60" objectMask="0xff00ff" nodeId="306" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="18"/>
+            <Shape name="002" translation="-0.373318 0.64949 0.556657" rotation="-90 -0 0" scale="1.375 1.375 1.30952" shapeId="61" objectMask="0xff00ff" nodeId="307" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="18"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="PartesMarcelini" objectMask="0xff00ff" nodeId="308">
+          <Shape name="Soporte" translation="-1.20525 0.813842 -8.05089" rotation="-90 -0 0" scale="1 0.862 1" shapeId="62" objectMask="0xff00ff" nodeId="309" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="Soporte" translation="1.22438 0.813842 -8.05089" rotation="-90 -0 0" scale="1 0.862 1" shapeId="62" objectMask="0xff00ff" nodeId="310" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="Soporte" translation="2.146 0.726467 -6.14074" rotation="-78.9 -0 0" shapeId="63" visibility="false" objectMask="0xff00ff" nodeId="311" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="19">
+            <TransformGroup name="transform" translation="-0.00399995 -11.8613 1.83185" rotation="-107.1 -0 0" objectMask="0xff00ff" nodeId="312">
+              <Shape name="Soporte" translation="0 -0.407603 -4.75321" rotation="90.0064 -0 0" scale="1.0374 1.3543 0.999442" shapeId="64" objectMask="0xff00ff" nodeId="313" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="19"/>
+              <Shape name="cube" translation="-0.6 -0.132568 0.00674951" rotation="-179.955 -0 0" shapeId="65" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="314" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+            </TransformGroup>
+          </Shape>
+          <Shape name="Soporte" translation="-2.14646 0.726467 -6.14074" rotation="-78.9 -0 0" shapeId="66" visibility="false" objectMask="0xff00ff" nodeId="315" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="19">
+            <TransformGroup name="transform" translation="0.0044601 -11.8613 1.83185" rotation="-107.1 -0 0" objectMask="0xff00ff" nodeId="316">
+              <Shape name="Soporte" translation="0 -0.407603 -4.75321" rotation="90.0064 -0 0" scale="1.0374 1.3543 0.999442" shapeId="64" objectMask="0xff00ff" nodeId="317" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="19"/>
+              <Shape name="cube" translation="-0.024 -0.127553 0.00471545" rotation="179.845 -0 0" shapeId="67" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="318" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+            </TransformGroup>
+          </Shape>
+          <Shape name="Soporte" translation="0 0 -0.756843" rotation="90 -0 0" shapeId="64" objectMask="0xff00ff" nodeId="319" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="Soporte" translation="0 5.96046e-08 -0.91137" rotation="90 -0 0" shapeId="68" objectMask="0xff00ff" nodeId="320" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="Palanca" translation="1.72784 0.0195392 4.06533" shapeId="69" objectMask="0xff00ff" nodeId="321" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <TransformGroup name="transform" translation="-0.24526 0.455726 -11.803" rotation="-169.022 -0 -180" objectMask="0xff00ff" nodeId="322">
+            <Shape name="HidraulicoPuerta" translation="0 0 1.90735e-06" rotation="-3.18235 -1.91393e-11 1.61958e-11" shapeId="70" objectMask="0xff00ff" nodeId="323" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19">
+              <Shape name="PistonPuerta" translation="1.49012e-08 0.00588293 1.11506" rotation="0 6.45262e-12 -8.06279e-13" shapeId="71" objectMask="0xff00ff" nodeId="324" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+            </Shape>
+          </TransformGroup>
+          <TransformGroup name="transform" translation="1.7493 -0.0619637 5.59304" scale="1.25 1.30534 1.14056" objectMask="0xff00ff" nodeId="325">
+            <Shape name="001" translation="-1.39944 0.0474693 -4.90375" rotation="90 -0 0" scale="0.8 0.876759 0.766082" shapeId="72" objectMask="0xff00ff" nodeId="326" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          </TransformGroup>
+          <Shape name="SoportePuerta" rotation="90 -0 0" shapeId="73" objectMask="0xff00ff" nodeId="327" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="Patas" translation="0.156 0.969473 4.742" rotation="-90 -90 0" shapeId="74" objectMask="0xff00ff" nodeId="328" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+        </TransformGroup>
+        <TransformGroup name="Calcos" objectMask="0xff00ff" nodeId="329">
+          <TransformGroup name="Izquierda" translation="1.69556 -0.102287 -0.860229" scale="1.44902 1.56041 2.28701" objectMask="0xff00ff" nodeId="330">
+            <Shape name="pPlane1" translation="0.00139012 0.00475939 1.713" scale="0.862652 0.801071 0.68982" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="331" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00139012 0.00475939 0.869569" scale="0.862652 0.801071 0.68982" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="332" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00139012 0.00475939 -0.00973379" scale="0.862652 0.801071 0.68982" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="333" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00139012 0.00475939 -0.883669" scale="0.862652 0.801071 0.68982" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="334" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00141096 0.0828663 -3.06035" scale="0.862652 0.801071 0.68982" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="335" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+          </TransformGroup>
+          <TransformGroup name="Derecha" translation="-1.7339 -0.102287 -0.868" scale="1.44902 1.56041 2.28701" objectMask="0xff00ff" nodeId="336">
+            <Shape name="pPlane1" translation="0.00261078 0.00786916 1.71777" rotation="180 -3.02249e-06 180" scale="0.862652 0.801071 0.683519" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="337" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00261073 0.00786908 0.872999" rotation="180 -3.02249e-06 180" scale="0.862652 0.801071 0.683519" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="338" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00261068 0.00786901 0.00118124" rotation="180 -3.02249e-06 180" scale="0.862652 0.801071 0.683519" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="339" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="0.00261064 0.00786894 -0.875425" rotation="180 -3.02249e-06 180" scale="0.862652 0.801071 0.683519" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="340" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+            <Shape name="pPlane1" translation="-0.00799991 0.0845675 -3.05637" rotation="180 -3.02249e-06 180" scale="0.862652 0.801071 0.683519" shapeId="15" clipDistance="300" objectMask="0xff00ff" nodeId="341" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="11"/>
+          </TransformGroup>
+          <Shape name="Claco" translation="0.0160303 -0.679242 -1.24" scale="1.375 1.375 1.30952" shapeId="75" objectMask="0xff00ff" nodeId="342" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="18"/>
+        </TransformGroup>
+        <TransformGroup name="atacherJointTrailer" translation="3.97506e-07 0.936229 9.09388" rotation="0 90 0" objectMask="0xff00ff" nodeId="343"/>
+        <TransformGroup name="RefBabero1" translation="1.722 -0.170842 -11.8077" objectMask="0xff00ff" nodeId="344">
+          <Shape name="Babero2" translation="-1.72159 0.170842 11.8078" rotation="90 -0 0" shapeId="76" objectMask="0xff00ff" nodeId="345" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+        </TransformGroup>
+        <TransformGroup name="RefBabero2" translation="1.244 -0.170842 -12.8813" scale="1.25 1.25 1.19" objectMask="0xff00ff" nodeId="346">
+          <Shape name="Babero1" translation="-0.995046 0.136674 10.8246" rotation="90 -0 0" scale="0.8 0.840339 0.8" shapeId="77" objectMask="0xff00ff" nodeId="347" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="19"/>
+          <Shape name="Calco" translation="-0.0537219 -0.605354 -0.00681783" rotation="180 -5.01096e-06 180" scale="0.246995 0.246995 0.247067" shapeId="78" objectMask="0xff00ff" nodeId="348" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="10"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="Luces" scale="0.593 0.593 0.84" objectMask="0xff00ff" nodeId="349">
+        <Shape name="rearLight23Orange" translation="-2.38748 0.0579063 -12.973" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="350" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="351" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="352" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.351 0.152255 -7.875" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="353" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="354" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="355" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.33545 -0.0933656 -4.669" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="356" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="357" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="358" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.33545 -0.0933656 -2.234" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="359" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="360" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="361" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.33545 -0.0933656 0.058" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="362" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="363" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="364" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.33545 -0.0933656 2.073" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="365" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="366" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="367" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.33545 -0.0933656 4.34" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="368" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="369" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="370" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="-2.416 0.66887 -10.2774" rotation="90 -90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="371" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="372" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="373" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.33 0.0610722 -12.983" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="374" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="375" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="376" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.289 0.152121 -7.87546" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="377" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="378" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="379" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.289 -0.0956504 -4.66939" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="380" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="381" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="382" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.289 -0.0956504 -2.23376" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="383" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="384" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="385" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.289 -0.0956504 0.0579368" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="386" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="387" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="388" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.289 -0.0956504 2.07322" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="389" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="390" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="391" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.289 -0.0956504 4.33979" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="392" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="393" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="394" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+        <Shape name="rearLight23Orange" translation="2.354 0.719793 -10.3" rotation="90 90 0" scale="0.632091 0.632091 0.632091" shapeId="79" clipDistance="300" objectMask="0xff00ff" nodeId="395" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" materialIds="22">
+          <Shape name="innerPartStatic" shapeId="80" clipDistance="75" objectMask="0xff00ff" nodeId="396" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="22"/>
+          <Shape name="lightStatic" translation="5.34058e-07 0.013742 0" shapeId="81" clipDistance="75" objectMask="0xff00ff" nodeId="397" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" buildNavMeshMask="0x8" decalLayer="1" materialIds="15"/>
+        </Shape>
+      </TransformGroup>
+      <TransformGroup name="Colisiones" objectMask="0xff00ff" nodeId="398">
+        <TransformGroup name="Colisions" translation="0 -0.216262 0" objectMask="0xff00ff" nodeId="399">
+          <Shape name="supportCol" translation="0 0.063732 -0.0769902" rotation="180 -0 0" shapeId="82" visibility="false" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" clipDistance="300" objectMask="0xff00ff" nodeId="400" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17">
+            <Shape name="supportCol" rotation="-16.5524 -0 0" shapeId="83" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="401" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="-37.115 -0 0" shapeId="84" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="402" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="47.948 -0 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="403" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="28.148 -0 0" shapeId="86" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="404" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+          </Shape>
+          <Shape name="supportCol" translation="0 0.0938028 0.0419921" rotation="167.947 -0 0" shapeId="87" visibility="false" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" clipDistance="300" objectMask="0xff00ff" nodeId="405" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17">
+            <Shape name="supportCol" rotation="-16.5524 -0 0" shapeId="88" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="406" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="-37.115 -0 0" shapeId="89" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="407" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="47.948 -0 0" shapeId="90" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="408" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="28.148 -0 0" shapeId="91" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="409" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+          </Shape>
+          <Shape name="supportCol" translation="0 0.117793 0.0241752" rotation="-168.402 -0 0" shapeId="92" visibility="false" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" clipDistance="300" objectMask="0xff00ff" nodeId="410" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17">
+            <Shape name="supportCol" rotation="-16.552 -0 0" shapeId="93" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="411" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="-37.115 -0 0" shapeId="94" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="412" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="47.948 -0 0" shapeId="95" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="413" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+            <Shape name="supportCol" rotation="28.148 -0 0" shapeId="96" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="414" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" materialIds="17"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="Colisions" objectMask="0xff00ff" nodeId="415">
+          <TransformGroup name="Colisions" objectMask="0xff00ff" nodeId="416">
+            <Shape name="supportCol" shapeId="97" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="417" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="17"/>
+            <Shape name="supportCol" translation="0 0.045966 -6.63206" shapeId="98" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" density="0.001" clipDistance="300" objectMask="0xff00ff" nodeId="418" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="17"/>
+          </TransformGroup>
+        </TransformGroup>
+        <Shape name="colpart3" shapeId="99" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="419" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="23"/>
+        <Shape name="cube" translation="1.699 0.349009 -5.0513" rotation="10.5 -0 0" shapeId="100" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="420" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+        <Shape name="cube" translation="-1.732 0.349009 -5.0513" rotation="10.5 -0 0" shapeId="100" static="true" compoundChild="true" collisionFilterGroup="0x2002" collisionFilterMask="0x2002" objectMask="0xff00ff" nodeId="421" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+      </TransformGroup>
+      <TransformGroup name="tensionBelts" objectMask="0xff00ff" nodeId="422">
+        <Shape name="tensionBeltsTigger" shapeId="101" kinematic="true" trigger="true" collisionFilterGroup="0x100000" collisionFilterMask="0x100000" objectMask="0xff00ff" nodeId="423" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="25"/>
+        <TransformGroup name="beltJointNode" translation="0 0.40451 -8.10216" objectMask="0xff00ff" nodeId="424"/>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 3.4674" rotation="0 -90 0" objectMask="0xff00ff" nodeId="425">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="426"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 2.467" rotation="0 -90 0" objectMask="0xff00ff" nodeId="427">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="428"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 1.467" rotation="0 -90 0" objectMask="0xff00ff" nodeId="429">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="430"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 0.467" rotation="0 -90 0" objectMask="0xff00ff" nodeId="431">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="432"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -1.467" rotation="0 -90 0" objectMask="0xff00ff" nodeId="433">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="434"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -2.467" rotation="0 -90 0" objectMask="0xff00ff" nodeId="435">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="436"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -3.467" rotation="0 -90 0" objectMask="0xff00ff" nodeId="437">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="438"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -4.38074" rotation="0 -90 0" objectMask="0xff00ff" nodeId="439">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="440"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -6.24312" rotation="0 -90 0" objectMask="0xff00ff" nodeId="441">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="442"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -6.96259" rotation="0 -90 0" objectMask="0xff00ff" nodeId="443">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="444"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.473322 -8.51839" rotation="0 -90 0" objectMask="0xff00ff" nodeId="445">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="446"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.473322 -9.67155" rotation="0 -90 0" objectMask="0xff00ff" nodeId="447">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="448"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -10.063" rotation="0 -90 0" objectMask="0xff00ff" nodeId="449">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="450"/>
+        </TransformGroup>
+        <TransformGroup name="beltStart1" translation="1.416 0.204564 -10.5586" rotation="0 -90 0" objectMask="0xff00ff" nodeId="451">
+          <TransformGroup name="beltEnd1" translation="0 0 2.85" objectMask="0xff00ff" nodeId="452"/>
+        </TransformGroup>
+      </TransformGroup>
+      <Shape name="dynamicMountTrigger" translation="0 1.75206 -2.58158" shapeId="102" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x1200000" collisionFilterMask="0x1200000" objectMask="0xff00ff" nodeId="453" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="16"/>
+      <TransformGroup name="SimpleIC" translation="1.43927 -0.0100705 3.22354" objectMask="0xff00ff" nodeId="454"/>
+      <Shape name="simple_Ic_Trigger" translation="1.99222 1.13581 2.92568" shapeId="103" kinematic="true" trigger="true" collisionFilterGroup="0x100000" collisionFilterMask="0x100000" objectMask="0xff00ff" nodeId="455" castsShadows="true" receiveShadows="true" renderedInEnvmap="false" nonRenderable="true" materialIds="24"/>
+      <TransformGroup name="SimpleIC" translation="1.43927 -0.0158799 3.61456" objectMask="0xff00ff" nodeId="456"/>
+      <TransformGroup name="SimpleIC" translation="1.43927 0.0972527 3.40995" objectMask="0xff00ff" nodeId="457"/>
+    </Shape>
+  </Scene>
+
+</i3D>
